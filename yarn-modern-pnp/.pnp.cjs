@@ -28,7 +28,7 @@ const RAW_RUNTIME_STATE =
       [null, {\
         "packageLocation": "./",\
         "packageDependencies": [\
-          ["cypress", "npm:16.6.0"],\
+          ["cypress", "npm:16.7.0"],\
           ["example-yarn-modern", "workspace:."]\
         ],\
         "linkType": "SOFT"\
@@ -468,8 +468,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["cypress", [\
-      ["npm:16.6.0", {\
-        "packageLocation": "./.yarn/unplugged/cypress-npm-16.6.0-d8ca7a12f8/node_modules/cypress/",\
+      ["npm:16.7.0", {\
+        "packageLocation": "./.yarn/unplugged/cypress-npm-16.7.0-03c33c86ce/node_modules/cypress/",\
         "packageDependencies": [\
           ["@cypress/request", "npm:4.0.1"],\
           ["@cypress/xvfb", "npm:1.2.4"],\
@@ -487,9 +487,9 @@ const RAW_RUNTIME_STATE =
           ["cli-table3", "npm:0.6.1"],\
           ["commander", "npm:6.2.1"],\
           ["common-tags", "npm:1.8.2"],\
-          ["cypress", "npm:16.6.0"],\
+          ["cypress", "npm:16.7.0"],\
           ["dayjs", "npm:1.11.23"],\
-          ["debug", "virtual:d8ca7a12f8848142df8d5e9889da33ce2cfafb1ac2dc5555125e7a7e4cac9e99f44276423a0e5683a3505435e5ef4f4af7a357daf9eb50ce7d81f6d75cc17c8c#npm:4.4.3"],\
+          ["debug", "virtual:03c33c86ce5992f475cd8e1d0e9b96d010b7809d6375c04d1a93e60f31152c9ff5af7cc4697b801f896dde9b19b25f178f2256edbeb0f56fbb9f41aaa3b23775#npm:4.4.3"],\
           ["eventemitter2", "npm:6.4.7"],\
           ["execa", "npm:4.1.0"],\
           ["executable", "npm:4.1.1"],\
@@ -548,13 +548,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:396a3691f7b25accf085fe2fff1f56eb7540eff3f2e928a7572ca1de9b831ff8f22136404f236aaed35d90369918dfc34392844d0f822a310563f34746dfb015#npm:3.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/debug-virtual-507f12afb6/8/runner/cache/others/berry/cache/debug-npm-3.2.7-754e818c7a-10c0.zip/node_modules/debug/",\
+      ["virtual:03c33c86ce5992f475cd8e1d0e9b96d010b7809d6375c04d1a93e60f31152c9ff5af7cc4697b801f896dde9b19b25f178f2256edbeb0f56fbb9f41aaa3b23775#npm:4.4.3", {\
+        "packageLocation": "./.yarn/__virtual__/debug-virtual-e04ee9f71e/8/runner/cache/others/berry/cache/debug-npm-4.4.3-0105c6123a-10c0.zip/node_modules/debug/",\
         "packageDependencies": [\
           ["@types/supports-color", null],\
-          ["debug", "virtual:396a3691f7b25accf085fe2fff1f56eb7540eff3f2e928a7572ca1de9b831ff8f22136404f236aaed35d90369918dfc34392844d0f822a310563f34746dfb015#npm:3.2.7"],\
+          ["debug", "virtual:03c33c86ce5992f475cd8e1d0e9b96d010b7809d6375c04d1a93e60f31152c9ff5af7cc4697b801f896dde9b19b25f178f2256edbeb0f56fbb9f41aaa3b23775#npm:4.4.3"],\
           ["ms", "npm:2.1.3"],\
-          ["supports-color", null]\
+          ["supports-color", "npm:8.1.1"]\
         ],\
         "packagePeers": [\
           "@types/supports-color",\
@@ -562,13 +562,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:d8ca7a12f8848142df8d5e9889da33ce2cfafb1ac2dc5555125e7a7e4cac9e99f44276423a0e5683a3505435e5ef4f4af7a357daf9eb50ce7d81f6d75cc17c8c#npm:4.4.3", {\
-        "packageLocation": "./.yarn/__virtual__/debug-virtual-5e5252c346/8/runner/cache/others/berry/cache/debug-npm-4.4.3-0105c6123a-10c0.zip/node_modules/debug/",\
+      ["virtual:396a3691f7b25accf085fe2fff1f56eb7540eff3f2e928a7572ca1de9b831ff8f22136404f236aaed35d90369918dfc34392844d0f822a310563f34746dfb015#npm:3.2.7", {\
+        "packageLocation": "./.yarn/__virtual__/debug-virtual-507f12afb6/8/runner/cache/others/berry/cache/debug-npm-3.2.7-754e818c7a-10c0.zip/node_modules/debug/",\
         "packageDependencies": [\
           ["@types/supports-color", null],\
-          ["debug", "virtual:d8ca7a12f8848142df8d5e9889da33ce2cfafb1ac2dc5555125e7a7e4cac9e99f44276423a0e5683a3505435e5ef4f4af7a357daf9eb50ce7d81f6d75cc17c8c#npm:4.4.3"],\
+          ["debug", "virtual:396a3691f7b25accf085fe2fff1f56eb7540eff3f2e928a7572ca1de9b831ff8f22136404f236aaed35d90369918dfc34392844d0f822a310563f34746dfb015#npm:3.2.7"],\
           ["ms", "npm:2.1.3"],\
-          ["supports-color", "npm:8.1.1"]\
+          ["supports-color", null]\
         ],\
         "packagePeers": [\
           "@types/supports-color",\
@@ -707,7 +707,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:.", {\
         "packageLocation": "./",\
         "packageDependencies": [\
-          ["cypress", "npm:16.6.0"],\
+          ["cypress", "npm:16.7.0"],\
           ["example-yarn-modern", "workspace:."]\
         ],\
         "linkType": "SOFT"\
